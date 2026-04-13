@@ -1,0 +1,13 @@
+<section class="p-5 ">
+    <h2 class="text-4xl font-semibold">All <span class="text-primary">Category</span></h2>
+<div class="mt-6 grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 gap-4">
+    @for (subcategory of subcategoriesList(); track subcategory._id) {
+        
+        <div class="shadow rounded hover:shadow-md cursor-pointer text-center p-7 flex flex-col justify-center items-center">
+            <i class="fa-solid fa-folder my-3 text-2xl text-green-700"></i>
+            <h3>{{subcategory.name}}</h3>
+        </div>
+    
+    }</div>
+
+</section>
